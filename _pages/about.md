@@ -11,4 +11,4 @@ I am a comparative political scientist, primarily examining ideology and represe
 
 My main research interest has always been the left-right dimension. My PhD dissertation examined how the left-right dimension manifests itself around the world and over time. I developed and provided evidence for a universal theory of left-right competition.
 
-My research has been published in the following academic journals: The Journal of Politics, European Journal of Political Research, Electoral Studies, Political Studies, Political Behavior, and Party Politics, Acta Politica, and International Political Science Review.
+My research has been published (or is conditionally accepted) in the following academic journals: The Journal of Politics, European Journal of Political Research, Electoral Studies, Political Studies, Political Behavior, and Party Politics, Acta Politica, and International Political Science Review.
