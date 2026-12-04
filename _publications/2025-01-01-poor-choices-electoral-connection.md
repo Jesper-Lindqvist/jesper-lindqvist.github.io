@@ -1,7 +1,7 @@
 ---
 title: "Poor Choices? Examining the Electoral Connection Behind Unequal Policy Representation"
 collection: publications
-category: manuscripts
+category: journal_articles
 permalink: /publication/2025-01-01-poor-choices-electoral-connection
 date: 2025-01-01
 venue: "European Journal of Political Research"
