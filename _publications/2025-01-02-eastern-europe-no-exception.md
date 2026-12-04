@@ -1,7 +1,7 @@
 ---
 title: "Eastern Europe is no exception: acceptance of inequality and left–right politics"
 collection: publications
-category: manuscripts
+category: journal_articles
 permalink: /publication/2025-01-02-eastern-europe-no-exception
 date: 2025-01-02
 venue: "Acta Politica"
