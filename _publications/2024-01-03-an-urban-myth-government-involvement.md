@@ -1,7 +1,7 @@
 ---
 title: "An urban myth? Government involvement in the economy and left–right politics"
 collection: publications
-category: manuscripts
+category: journal_articles
 permalink: /publication/2024-01-03-an-urban-myth-government-involvement
 date: 2024-01-03
 venue: "International Political Science Review"
