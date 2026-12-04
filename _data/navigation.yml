@@ -10,9 +10,6 @@
 main:
   - title: "Publications"
     url: /publications/
-
-  - title: "Teaching"
-    url: /teaching/    
         
   - title: "Blog Posts & Op-Eds"
     url: /blog-posts/
