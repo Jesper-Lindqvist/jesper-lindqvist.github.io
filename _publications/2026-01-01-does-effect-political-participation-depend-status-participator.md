@@ -1,7 +1,7 @@
 ---
 title: "Does the Effect of Political Participation Depend on the Status of the Participator?"
 collection: publications
-category: manuscripts
+category: journal_articles
 permalink: /publication/2026-01-01-does-effect-political-participation-depend-status-participator
 date: 2026-01-01
 venue: "The Journal of Politics"
