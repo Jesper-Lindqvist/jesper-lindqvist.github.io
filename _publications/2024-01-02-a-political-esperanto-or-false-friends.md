@@ -1,7 +1,7 @@
 ---
 title: "A political Esperanto, or false friends? Left and right in different political contexts"
 collection: publications
-category: manuscripts
+category: journal_articles
 permalink: /publication/2024-01-02-a-political-esperanto-or-false-friends
 date: 2024-01-02
 venue: "European Journal of Political Research"
