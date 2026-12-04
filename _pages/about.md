@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a comparative political scientist, primarily examining ideology and representation. I am currently employed as a Postdoctoral Researcher at Lund University, where I research political parties together with Jonathan Polk as part of the RJ funded project "Political Party Competition and the Transnational Cleavage in Europe." I previously researched unequal opinion-policy congruence and representation at Gothenburg University.
+I am a comparative political scientist, primarily examining ideology and representation. I am currently employed as a Postdoctoral Researcher at Lund University, where I research political parties together with Jonathan Polk as part of the RJ funded project "Political Party Competition and the Transnational Cleavage in Europe." I previously researched unequal opinion-policy congruence and representation at the University of Gothenburg.
 
 My main research interest has always been the left-right dimension. My PhD dissertation examined how the left-right dimension manifests itself around the world and over time. I developed and provided evidence for a universal theory of left-right competition.
 
