@@ -1,7 +1,7 @@
 ---
 title: "Is opinion-policy congruence rewarded at the ballot box?"
 collection: publications
-category: manuscripts
+category: journal_articles
 permalink: /publication/2024-01-01-is-opinion-policy-congruence-rewarded
 date: 2024-01-01
 venue: "Electoral Studies"
